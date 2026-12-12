@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   },
   referrer: "no-referrer",
   other: {
-    "color-scheme": "light",
+    "color-scheme": "dark",
     "format-detection": "telephone=no, date=no, email=no, address=no",
   },
 };
@@ -118,7 +118,7 @@ export default function RootLayout({
       <body className="min-h-dvh">
         <a
           href="#content"
-          className="sr-only rounded-md bg-slate-950 px-3 py-2 text-sm font-semibold text-white focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50"
+          className="sr-only rounded-md bg-zinc-50 px-3 py-2 text-sm font-semibold text-zinc-950 focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50"
         >
           Skip to content
         </a>

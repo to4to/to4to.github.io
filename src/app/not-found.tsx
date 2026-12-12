@@ -1,20 +1,32 @@
 import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 
 export default function NotFound() {
     return (
-        <main className="mx-auto grid min-h-dvh w-full max-w-3xl place-items-center px-5 py-14">
-            <section className="text-center">
-                <p className="text-sm font-medium text-white/50">404</p>
-                <h1 className="mt-3 text-3xl font-semibold tracking-tight text-white">
+        <main className="relative mx-auto grid min-h-dvh w-full max-w-3xl place-items-center px-5 py-14 overflow-hidden">
+            {/* Background orbs */}
+            <div className="absolute top-1/4 left-1/4 h-64 w-64 rounded-full bg-white/5 blur-3xl" aria-hidden="true" />
+            <div className="absolute bottom-1/3 right-1/4 h-48 w-48 rounded-full bg-white/5 blur-3xl" aria-hidden="true" />
+
+            <section className="relative text-center">
+                <p
+                    className="glitch-text text-8xl font-bold tracking-tight text-zinc-300 sm:text-9xl"
+                    data-text="404"
+                    aria-label="404 error"
+                >
+                    404
+                </p>
+                <h1 className="mt-4 text-2xl font-semibold tracking-tight text-zinc-50 sm:text-3xl">
                     Page not found
                 </h1>
-                <p className="mt-3 text-sm leading-relaxed text-white/65">
-                    The page you are looking for does not exist.
+                <p className="mt-3 text-sm leading-relaxed text-zinc-400">
+                    The page you are looking for does not exist or has been moved.
                 </p>
                 <Link
                     href="/"
-                    className="mt-6 inline-flex items-center rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-white/85 transition-colors hover:border-white/20 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/50"
+                    className="mt-8 inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] backdrop-blur-sm px-5 py-3 text-sm font-semibold text-zinc-100 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md hover:border-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/20"
                 >
+                    <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                     Return home
                 </Link>
             </section>

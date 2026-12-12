@@ -16,7 +16,7 @@ export default function TwitterImage() {
                     flexDirection: "column",
                     justifyContent: "center",
                     padding: 80,
-                    backgroundColor: "#070a10",
+                    backgroundColor: "#000000",
                     color: "#e7eaf2",
                 }}
             >
@@ -35,7 +35,7 @@ export default function TwitterImage() {
                             maxWidth: 980,
                         }}
                     >
-                        Reliable products, clear interfaces, and maintainable systems.
+                        GenAI × SRE — turning AI prototypes into production.
                     </div>
                     <div
                         style={{
@@ -57,7 +57,7 @@ export default function TwitterImage() {
                                 width: 10,
                                 height: 10,
                                 borderRadius: 999,
-                                background: "rgba(34, 211, 238, 0.9)",
+                                background: "rgba(255, 255, 255, 0.9)",
                             }}
                         />
                         Calm systems. Reliable software.

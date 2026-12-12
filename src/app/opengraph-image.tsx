@@ -16,7 +16,7 @@ export default function OpenGraphImage() {
                     flexDirection: "column",
                     justifyContent: "space-between",
                     padding: 72,
-                    backgroundColor: "#070a10",
+                    backgroundColor: "#000000",
                     color: "#e7eaf2",
                 }}
             >
@@ -40,7 +40,7 @@ export default function OpenGraphImage() {
                                 width: 12,
                                 height: 12,
                                 borderRadius: 999,
-                                background: "rgba(34, 211, 238, 0.9)",
+                                background: "rgba(255, 255, 255, 0.9)",
                             }}
                         />
                         Calm systems. Reliable software.
@@ -58,7 +58,7 @@ export default function OpenGraphImage() {
                             color: "rgba(231, 234, 242, 0.68)",
                         }}
                     >
-                        Reliable products, clear interfaces, maintainable systems, and developer tooling.
+                        GenAI × SRE — turning AI prototypes into production.
                     </div>
                 </div>
 

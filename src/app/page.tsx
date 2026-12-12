@@ -16,10 +16,19 @@ export default function Home() {
       <StructuredData />
       <Banner />
       <Hero />
+
+      <div className="section-divider" aria-hidden="true" />
       <About />
+
+      <div className="section-divider" aria-hidden="true" />
       <Work />
+
+      <div className="section-divider" aria-hidden="true" />
       <Socials />
+
+      <div className="section-divider" aria-hidden="true" />
       <Contact />
+
       <Footer />
     </main>
   );

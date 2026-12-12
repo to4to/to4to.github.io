@@ -76,13 +76,26 @@ const CopyEmailButton = ({ emailAddress }: CopyEmailButtonProps) => {
                     : `Copy ${emailAddress} to clipboard`
             }
             disabled={hasCopied}
-            className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/12 bg-white/6 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200/55 disabled:cursor-default"
+            className={`inline-flex items-center justify-center gap-2 rounded-xl border px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/20 disabled:cursor-default ${
+                hasCopied
+                    ? "border-white/15 bg-white/10 shadow-lg shadow-black/30"
+                    : "border-white/10 bg-white/6 hover:bg-white/12 hover:border-white/20"
+            }`}
         >
-            {hasCopied ? (
-                <Check className="h-4 w-4" aria-hidden="true" />
-            ) : (
-                <Copy className="h-4 w-4" aria-hidden="true" />
-            )}
+            <span className="relative h-4 w-4">
+                <Check
+                    className={`absolute inset-0 h-4 w-4 text-zinc-300 transition-all duration-300 ${
+                        hasCopied ? "opacity-100 scale-100" : "opacity-0 scale-50"
+                    }`}
+                    aria-hidden="true"
+                />
+                <Copy
+                    className={`absolute inset-0 h-4 w-4 transition-all duration-300 ${
+                        hasCopied ? "opacity-0 scale-50" : "opacity-100 scale-100"
+                    }`}
+                    aria-hidden="true"
+                />
+            </span>
             {hasCopied ? "Copied" : "Copy email"}
         </button>
     );

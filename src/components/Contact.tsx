@@ -10,16 +10,16 @@ const Contact = () => {
     const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(emailAddress)}&su=${encodeURIComponent(emailSubject)}`;
 
     return (
-        <section id="contact" className="scroll-mt-24 py-12 sm:py-16">
-            <div className="grid overflow-hidden rounded-lg border border-slate-900/10 bg-white shadow-xl shadow-slate-950/8 lg:grid-cols-[1fr_0.62fr]">
+        <section id="contact" className="scroll-mt-24 py-12 sm:py-16 reveal-scale-on-scroll">
+            <div className="grid overflow-hidden rounded-2xl border border-white/10 bg-white/[0.02] shadow-xl shadow-black/30 lg:grid-cols-[1fr_0.62fr]">
                 <div className="p-6 sm:p-8 lg:p-10">
-                    <p className="text-sm font-semibold uppercase tracking-[0.22em] text-teal-700">
+                    <p className="text-sm font-semibold uppercase tracking-[0.22em] text-zinc-300">
                         Contact
                     </p>
-                    <h2 className="mt-4 max-w-2xl text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
+                    <h2 className="mt-4 max-w-2xl text-4xl font-semibold tracking-tight text-zinc-50 sm:text-5xl">
                         Let&apos;s talk about the next build.
                     </h2>
-                    <p className="mt-5 max-w-2xl text-base leading-8 text-slate-700">
+                    <p className="mt-5 max-w-2xl text-base leading-8 text-zinc-400">
                         I am open to software development opportunities, focused project work,
                         and practical conversations around building reliable products.
                     </p>
@@ -28,7 +28,7 @@ const Contact = () => {
                         {contactNotes.map((note) => (
                             <span
                                 key={note}
-                                className="rounded-full border border-slate-900/10 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-600"
+                                className="rounded-full border border-white/10 bg-gradient-to-r from-white/[0.05] to-white/[0.03] px-3.5 py-1.5 text-xs font-semibold text-zinc-400 transition-colors hover:border-white/15 hover:from-white/[0.06] hover:to-white/[0.05]"
                             >
                                 {note}
                             </span>
@@ -36,15 +36,19 @@ const Contact = () => {
                     </div>
                 </div>
 
-                <div className="border-t border-slate-900/10 bg-slate-950 p-6 text-white sm:p-8 lg:border-l lg:border-t-0 lg:p-10">
-                    <div className="flex h-full flex-col justify-between gap-8">
+                <div className="animated-gradient-bg border-t border-white/10 p-6 text-white sm:p-8 lg:border-l lg:border-t-0 lg:p-10 relative overflow-hidden">
+                    {/* Decorative glow orbs */}
+                    <div className="absolute top-6 right-8 h-32 w-32 rounded-full bg-white/5 blur-3xl" aria-hidden="true" />
+                    <div className="absolute bottom-8 left-4 h-24 w-24 rounded-full bg-white/5 blur-3xl" aria-hidden="true" />
+
+                    <div className="relative flex h-full flex-col justify-between gap-8">
                         <div>
-                            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-200/80">
+                            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-300/80">
                                 Email
                             </p>
                             <a
                                 href={mailtoUrl}
-                                className="mt-3 inline-flex break-all text-lg font-semibold text-white underline decoration-white/18 underline-offset-4 transition hover:decoration-white/45"
+                                className="mt-3 inline-flex break-all text-lg font-semibold text-white underline decoration-white/15 underline-offset-4 transition hover:decoration-white/40"
                             >
                                 {emailAddress}
                             </a>
@@ -56,7 +60,7 @@ const Contact = () => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 referrerPolicy="no-referrer"
-                                className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+                                className="btn-glow inline-flex items-center justify-center gap-2 rounded-xl bg-zinc-50 px-5 py-3.5 text-sm font-semibold text-zinc-950 transition hover:bg-zinc-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
                             >
                                 <Mail className="h-4 w-4" aria-hidden="true" />
                                 Send email
