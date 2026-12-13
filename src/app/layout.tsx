@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   },
   referrer: "no-referrer",
   other: {
-    "color-scheme": "dark",
+    "color-scheme": "light dark",
     "format-detection": "telephone=no, date=no, email=no, address=no",
   },
 };
@@ -111,6 +111,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={htmlClassName} suppressHydrationWarning>
       <head>
+        {/* eslint-disable-next-line @next/next/no-sync-scripts -- tiny theme init must run before paint to avoid a flash */}
+        <script src="/theme-init.js" />
         {isDevelopment ? null : (
           <meta httpEquiv="Content-Security-Policy" content={contentSecurityPolicy} />
         )}

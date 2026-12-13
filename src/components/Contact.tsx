@@ -11,15 +11,15 @@ const Contact = () => {
 
     return (
         <section id="contact" className="scroll-mt-24 py-12 sm:py-16 reveal-scale-on-scroll">
-            <div className="grid overflow-hidden rounded-2xl border border-white/10 bg-white/[0.02] shadow-xl shadow-black/30 lg:grid-cols-[1fr_0.62fr]">
+            <div className="grid overflow-hidden rounded-2xl border border-black/10 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.02] shadow-xl shadow-black/10 dark:shadow-black/30 lg:grid-cols-[1fr_0.62fr]">
                 <div className="p-6 sm:p-8 lg:p-10">
-                    <p className="text-sm font-semibold uppercase tracking-[0.22em] text-zinc-300">
+                    <p className="text-sm font-semibold uppercase tracking-[0.22em] text-zinc-600 dark:text-zinc-300">
                         Contact
                     </p>
-                    <h2 className="mt-4 max-w-2xl text-4xl font-semibold tracking-tight text-zinc-50 sm:text-5xl">
+                    <h2 className="mt-4 max-w-2xl text-4xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-5xl">
                         Let&apos;s talk about the next build.
                     </h2>
-                    <p className="mt-5 max-w-2xl text-base leading-8 text-zinc-400">
+                    <p className="mt-5 max-w-2xl text-base leading-8 text-zinc-600 dark:text-zinc-400">
                         I am open to software development opportunities, focused project work,
                         and practical conversations around building reliable products.
                     </p>
@@ -28,7 +28,7 @@ const Contact = () => {
                         {contactNotes.map((note) => (
                             <span
                                 key={note}
-                                className="rounded-full border border-white/10 bg-gradient-to-r from-white/[0.05] to-white/[0.03] px-3.5 py-1.5 text-xs font-semibold text-zinc-400 transition-colors hover:border-white/15 hover:from-white/[0.06] hover:to-white/[0.05]"
+                                className="rounded-full border border-black/10 dark:border-white/10 bg-gradient-to-r from-white/[0.05] to-white/[0.03] px-3.5 py-1.5 text-xs font-semibold text-zinc-600 dark:text-zinc-400 transition-colors hover:border-black/15 dark:hover:border-white/15 hover:from-white/[0.06] hover:to-white/[0.05]"
                             >
                                 {note}
                             </span>
@@ -36,7 +36,7 @@ const Contact = () => {
                     </div>
                 </div>
 
-                <div className="animated-gradient-bg border-t border-white/10 p-6 text-white sm:p-8 lg:border-l lg:border-t-0 lg:p-10 relative overflow-hidden">
+                <div className="animated-gradient-bg border-t border-black/10 dark:border-white/10 p-6 text-white sm:p-8 lg:border-l lg:border-t-0 lg:p-10 relative overflow-hidden">
                     {/* Decorative glow orbs */}
                     <div className="absolute top-6 right-8 h-32 w-32 rounded-full bg-white/5 blur-3xl" aria-hidden="true" />
                     <div className="absolute bottom-8 left-4 h-24 w-24 rounded-full bg-white/5 blur-3xl" aria-hidden="true" />
